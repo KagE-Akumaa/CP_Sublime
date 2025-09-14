@@ -1,0 +1,7 @@
+subl -n <file> → new window (forces it).
+
+subl -a <file> → add file to current window (if Sublime is running).
+
+subl -b <file> → open in background (don’t focus Sublime).
+
+subl -w <file> → wait until file is closed (useful for scripts).

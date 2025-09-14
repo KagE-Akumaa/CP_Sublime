@@ -1,0 +1,10 @@
+[
+  {
+    "caption": "Competitive: Start Backend Server",
+    "command": "start_backend_server"
+  },
+  {
+    "caption": "Competitive: Stop Backend Server",
+    "command": "stop_backend_server"
+  }
+]

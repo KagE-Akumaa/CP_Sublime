@@ -1,0 +1,18 @@
+[
+  {
+    "id": "tools",
+    "children": [
+      { "caption": "-" },
+      {
+        "caption": "Competitive",
+        "children": [
+          {
+            "caption": "Start Backend Server",
+            "command": "start_backend_server"
+          },
+          { "caption": "Stop Backend Server", "command": "stop_backend_server" }
+        ]
+      }
+    ]
+  }
+]
